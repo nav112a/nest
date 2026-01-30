@@ -1,0 +1,128 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+/* Main Container */
+.aboutus-container {
+  max-width: 1200px;
+  margin: auto;
+  padding: 50px 20px;
+  background-color: #f4f6f9;
+}
+
+/* Header Section */
+.aboutus-header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.aboutus-header h1 {
+  font-size: 42px;
+  color: #222;
+}
+
+.tagline {
+  font-size: 18px;
+  color: #555;
+  margin-top: 8px;
+}
+
+/* All Sections */
+.aboutus-content > div {
+  margin-bottom: 50px;
+}
+
+/* Section Headings */
+.aboutus-content h2 {
+  text-align: center;
+  font-size: 28px;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+/* Paragraph Styling */
+.aboutus-content p {
+  max-width: 800px;
+  margin: auto;
+  text-align: center;
+  font-size: 16px;
+  line-height: 1.6;
+  color: #444;
+}
+
+/* Values Grid */
+.values-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 25px;
+  margin-top: 30px;
+}
+
+/* Value Cards */
+.value-card {
+  background: #ffffff;
+  padding: 25px;
+  border-radius: 10px;
+  text-align: center;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  transition: 0.3s;
+}
+
+.value-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+}
+
+.value-card h3 {
+  color: #0d6efd;
+  margin-bottom: 10px;
+}
+
+/* Team Section */
+.team-section p {
+  margin-top: 10px;
+}
+
+/* Stats Section */
+.stats-section {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 25px;
+  margin-top: 30px;
+}
+
+/* Stat Boxes */
+.stat {
+  background: #0d6efd;
+  color: white;
+  padding: 25px;
+  border-radius: 10px;
+  text-align: center;
+}
+
+.stat-number {
+  font-size: 32px;
+  font-weight: bold;
+  margin-bottom: 5px;
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+
+  .aboutus-header h1 {
+    font-size: 32px;
+  }
+
+  .aboutus-content h2 {
+    font-size: 24px;
+  }
+
+  .aboutus-content p {
+    font-size: 15px;
+  }
+
+}
